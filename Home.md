@@ -195,16 +195,16 @@ In  materials  it is  used  as  a  hole making  machine  in   various  materials
 Fig.5 Drilling Machine[3]
 
 ## 5.Nuts and Bolts :
-These   two  are  used  to join  two materials  or machines  together. Bolt  is  also  known  as   a   screw. A  bolt  can  be  used  without  a  nut .  Whereas   a nut  cannot  be  used   without  a  bolt. It  is  a  fundamental  component  in  various  construction  projects  to  maintain  a strong  bond  which  can  last  for  a longer  time   so   that  it doesn’t  loosens  the parts.  A screw  is  a  mechanism  that  converts  rotational  motion to  linear  motion. 
-
-![](https://cdn-images-1.medium.com/max/1400/1*PWV8wLmTH2DwQ61rAktTig.jpeg)
+These   two  are  used  to join  two materials  or machines  together. Bolt  is  also  known  as   a   screw. A  bolt  can  be  used  without  a  nut .  Whereas   a nut  cannot  be  used   without  a  bolt. It  is  a  fundamental  component  in  various  construction  projects  to  maintain  a strong  bond  which  can  last  for  a longer  time   so   that  it doesn’t  loosens  the parts.  A screw  is  a  mechanism  that  converts  rotational  motion to  linear  motion.
+ 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4iW7zpj1g64yPWY0RP4olXKGh4_hveXUarTkV2eX9Ev6SXJwLSg)
 
 Fig.6 Nuts and Bolts[3]
 
 ## 6.   Caster wheels:
 These  wheels  help  in  the  movement  of the  machine  so  that it can  draw  geometrical  figures. It also helps  in support  and  balance .
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfhUv8aIwiRJcwZ-K2pJXwk5kv7-TIWVol0cEd3_DTgsVSvZOgFw)
+ 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHSHLClTIZmfW_fj1ItXFdIx1YzqvReqFbHstMNtPiGlO_86Eq)
  
 Fig.7 Caster Wheels[3]
 
@@ -225,6 +225,7 @@ This  board  is  used  as  a  base  for  making  electronic  prototypes .It is  
 
 ## 8.Power  supply( 5V  adapter and  2A  current )  :  
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjh-LL7QJ6NIkHTISgh9ld2HpYU6I-medvTwn9ukSJoOC4Idmj)
  
 Fig.9 Adapter for power supply[3]
 It converts  the  current  from  a source  to   the  correct   voltage  , frequency and   current. It   is  a  device  which  supplies  electric  current. 
@@ -232,12 +233,16 @@ It converts  the  current  from  a source  to   the  correct   voltage  , freque
 
 
 ## 9.USB   cables : 
- 
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJhSuKehuIoGn-sRKB1f72tvbbHD0JFAtk6VnXCWZTs--UarwPKg)
+
 Fig.10 USB Cables[3]
 This  makes  a  connection between two devices  to  share information  ,  power  ,  and  communication too  which  establishes  specifications  for  connectors  and  cables. 
 
 ## 10.Servo motor :
- 
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTksl-W-fO0BSdYsEQoNgloNw4NF3_fG54-WNKysH6yXjhk4Epf)
+
 Fig.11 Servo Motor[3]
 
 
@@ -258,7 +263,8 @@ This motor allows precise control  angular position ,  linear position  ,  accel
 8.A  stripe  of  appropriate  length   and  clothespin  ,  attach  the  pen  to the  servo    where  the  distance  between  the  free  horn  end  and  the  pen tip  should  be  approx.  20cm.
 9.Fig.11.1 shows a ready designing machine with parts such as, Servo with rigid base, Free end servo, Caster wheels, Pen holder, Pen tip, Horns, Aluminium strips.all parts are well fixed with nuts and bolts.
 
- 
+![](https://cdn.instructables.com/FNM/WO62/I10JLLU5/FNMWO62I10JLLU5.LARGE.jpg)
+
 Fig.12 Ready Designing Machine[3]
 NOTE : During  construction  the  two  should  be in mind  as  distance  between  them should  be  20cm  and calibration  has to be  done  properly.
 
@@ -268,21 +274,25 @@ This  section is  very  interesting  and  important  as  coding  helps  the  rob
 
 
 # 6. Description
-                   ##  Robots used for manufacturing cars 
+
+## Robots used for manufacturing cars 
 
 This helps reducing of  warranty  costs  and improving  the quality.It increases capacity  and  protects  workers from  dirty  and  dangerous  jobs. Robots  are  exclusively  used  in  assembling  of  car  for  spot  welding  and  painting[10].
  
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjiU72atRwmqwSxzMQV1dFhRP9h4v4Xo7P3RSIpVO9Kj0V9lrt-A)
+
 Fig 13. Robots working during manufacturing of cars[10]
 
 
 
 # 7.Calculate cost estimation for the existing solution.
-1.arduino	Rs.300
-2.bread board	Rs.100
-3.power supply and USB	Rs.300
-4.nuts and bolts	Rs.100
-5.servo motor	Rs.800
-6.Caster wheels	Rs.300
+|1.|arduino|Rs.300|
+|--|-------|------|
+|2.|bread board|Rs.100|
+|3.|power supply and USB|Rs.300|
+|4.|nuts and bolts|Rs.100|
+|5.|servo motor|Rs.800|
+|6.|Caster wheels|Rs.300|
 
 Total  cost Rs.1900
 
@@ -292,7 +302,7 @@ Total  cost Rs.1900
 
 
 [1] 	“axidraw,” [Online]. Available: https://www.axidraw.com. [Accessed 31 august 2018].<br>
-[2] 	 2018 june 12. [Online]. Available: https:/en.wikipedia.org. [Accessed 30 august 2018].<br>
+[2] 	 2018 june 12. [Online]. Available: https://en.wikipedia.org. [Accessed 30 august 2018].<br>
 [3] 	 [Online]. Available: https://www.bing.com. [Accessed 29 august 2018].<br>
 [4] 	l. garg, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 30 august 2018].<br>
 [5] 	m. box, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 30 august 2018].<br>
@@ -303,7 +313,7 @@ Total  cost Rs.1900
 [10] 	 acieta , [Online]. Available: https://www.acieta.com. [Accessed 30 august 2018].<br>
 [11] 	D. A. Chris Poole, 29 March 2017. [Online]. Available: http://www.fabricator.com.<br>
 [12] 	M. W. Shota Nasu, “IEEE Xplore,” 26 january 2016. [Online]. Available: https://ieeexplore.ieee.org. [Accessed 28 08 2018].<br>
-[13] 	 18 november 2016. [Online]. Available: hhtps://en.wikipedia.org. [Accessed 29 august 2018].
+[13] 	 18 november 2016. [Online]. Available: https://en.wikipedia.org. [Accessed 29 august 2018].
 
 
 
