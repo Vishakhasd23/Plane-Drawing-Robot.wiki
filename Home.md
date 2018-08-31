@@ -32,8 +32,11 @@
 # 1.Introduction:
 
 A robot is a machine which can complete one or more tasks automatically  with speed and precision. It has capability of completing complex tasks automatically  and  specially which are programmed by a computer.[1]
+
 A drawing robot is a machine which can draw images by programming it through a software or by connecting it to a mobile app where we can give instruction to draw images.[1]
+
 This robot is used in various sectors or fields like institutions , hospitality sectors , fabrication, manufacturing companies of pen and ink .[1]
+
 These robots are used for calligraphy writing , to sign diplomas and certificates , to leave personalized message for guests in hotels , politicians and elected officials use as signature machine and also to test the hardware of  smartphones and tablets.[1]
 
 
@@ -42,7 +45,9 @@ These robots are used for calligraphy writing , to sign diplomas and certificate
 
 ## 1.Official Signature Machine:
 This machine was designed by “John Isaac Hawkins” in 1803 which is very useful in duplicating signatures. Celebrities and Politicians receive hundreds of letter a day. This leads to a situation that they must artificially produce their signature .It is also useful to put signatures on marks cards,Transfer Certificate etc.[2]
+
  ![](https://cdn.evilmadscientist.com/catalog/emskits/axidraw/site/640v3/blogPhotos/1@2x.jpg)
+
 Fig. 1.1Official signature machine[3]
 
 
@@ -78,7 +83,9 @@ Fig.1.4 drawing bot project[3]
 
 ## 2)Turtle-Robot: 
 These robots are slow moving robots with tight turning radiuses . in many number there programming languages like Turtle Graphics . this graphics can be used in  investigation of advanced topics like L-systems  and affine geometry .Turtle has 3 attributes like-location, direction and pen.
+
 This is divided in 3 sections in which the first one is  Electrical  which involves PCB assembling and testing , the second is Mechanical which involves chassis assembly , and the last one is Firmware which involves calibration and programming.[5]
+
 Pen has attributes like onand off mechanism, change color or width of pointer. The turtle can be controlled by a remote controller to change its position or turn by any degrees.
 
 https://www.instructables.com/id/DFRobot-Turtle-Robot/
@@ -91,7 +98,8 @@ Fig.1.5 turtle drawing robot[3]
 
 ## 3)Arduino Drawing Robot:
 The  goals of this project include easy  to build , easy to program , low cost . The electronics components include Arduino uno , geared V stepper , Darlington driver , half size breadboard , male-male jumpers , micro servo and some parts. The hardware components  include O-ring , caster bearing , flat head screw . The  mechanical components are ball bearing caster , chassis , wheels , stepper bracket , pen holder , pen collar.[6]
-This robot uses aurduino software .
+
+This robot uses arduino software .
 
 https://www.instructables.com/id/DFRobot-Turtle-Robot/
 
@@ -116,7 +124,8 @@ Fig. 1.7 spirography robot[3]
 
 ## 5)Plotter Drawing Robot:
 The components used are stepper motor , rubber belt , breadboard or PCB , marker pen, motor driver shield ,servo  motor , adapter , lead weight , jumper wires .[8]
-Used to plot designs on X-Y planes.
+
+it is used to plot designs on X-Y planes.
 
 https://www.instructables.com/id/XY-Plotter-Drawing-Robot-Arduino-Polargraph/
 
@@ -130,7 +139,9 @@ Fig . 1.8 plotter drawing robot [3]
 
 ## 6)Servo Arm Drawing Robot:
 The components used making of the robot are acrylic sheet , modelcraft RS-2 junior servo , ES-05 servos , nuts and bolts , servo lead extenders (optional) , washers and nylock nuts.
+
 It works on the principle of  An automatic device that uses error-sensing negative feedback to correct the action of a mechanism.[9]
+
 Used to write letters on paper just like human arm.
 
 https://www.youtube.com/watch?v=3_krUnJrNpU 
@@ -263,13 +274,21 @@ This motor allows precise control  angular position ,  linear position  ,  accel
 
 ## 1.Steps for making of mechanical part :
 1.In  each  horns  drill  two  holes  in   such  a  way  that  the  distance between them   is   same  for all the horns 
-2.To  make  a  rigid  support  at one end, make  four  appropriate  holes with  same  and  appropriate distances  and  screw  the  servos  and  then  attach  to the  box. This  setup  will be useful in giving  rigid support .
-3.With  a  distance  of   approx.  20cm    join  combinations   of   aluminium  stripes  from  the  kit   to  any  two  horns .
-4.To   one  servo   attach  one  horn  with rigid support  and  fix  the   other horn  to  the  other  servo   and before fixing  these  horns  make  sure that the   servos are  at  90 degrees   such  that  the  rigid  servo  is  parallel  to   the  stripes  and  free  end  servo  in  a  perpendicular  position .
-5.Take  two  15 cm  longest  stripes   from  the  mechanix  kit  , now  attach  those  stripes   to  the  lower  end  of  the   free  end  servo  parallel to it .
+
+2.To  make  a  rigid  support  at one end, make  four  appropriate  holes with  same  and  appropriate distances  and  screw  the  servos  and  then  attach  to the  box. This  setup  will be useful in giving  rigid support.
+
+3.With  a  distance  of   approx.  20cm    join  combinations   of   aluminium  stripes  from  the  kit   to  any  two  horns.
+
+4.To   one  servo   attach  one  horn  with rigid support  and  fix  the   other horn  to  the  other  servo   and before fixing  these  horns  make  sure that the   servos are  at  90 degrees   such  that  the  rigid  servo  is  parallel  to   the  stripes  and  free  end  servo  in  a  perpendicular  position.
+
+5.Take  two  15 cm  longest  stripes   from  the  mechanix  kit  , now  attach  those  stripes   to  the  lower  end  of  the   free  end  servo  parallel to it.
+
 6.Now  fix  the  caster  wheel   at  the  bottom  of  the  arm  using  a  pen which  is   constructed  in  the  previous  step   which  helps  in  support  and balance.
-7.at  the  end  of  the  last  step   the  last  servo  should  be  attached  with  feviquick or  glue  which  makes  it rigid  to  support .
-8.A  stripe  of  appropriate  length   and  clothespin  ,  attach  the  pen  to the  servo    where  the  distance  between  the  free  horn  end  and  the  pen tip  should  be  approx.  20cm.
+
+7.at  the  end  of  the  last  step   the  last  servo  should  be  attached  with  feviquick or  glue  which  makes  it rigid  to  support.
+
+8.A  stripe  of  appropriate  length   and  clothespin  ,  attach  the  pen  to the  servo    where  the  distance  between  the  free  horn  end  and  the  pen tip  should  be  approx 20cm.
+
 9.Fig.11.1 shows a ready designing machine with parts such as, Servo with rigid base, Free end servo, Caster wheels, Pen holder, Pen tip, Horns, Aluminium strips.all parts are well fixed with nuts and bolts.
 
 ![](https://cdn.instructables.com/FNM/WO62/I10JLLU5/FNMWO62I10JLLU5.LARGE.jpg)
