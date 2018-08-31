@@ -154,6 +154,7 @@ Fig.1.9 servo-arm drawing robot[3]
 
 
 Table 1. information on components or parts used in the device
+
 |Sl, No.|Components or Parts used||Mechanism/working Principle identified||Links|
 |-------|-------------|----------|-----------------|---------------------|-----|
 |	|Electronics|Mechanical|Electronics|Mechanical| 	
