@@ -20,11 +20,6 @@ Robot artist
 ## 4. Users:
  Common people
 
-
-
-
-
- 
 |Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
 |1.How much does it cost?| |	
@@ -32,34 +27,31 @@ Robot artist
 |3.What other features you expect?| |
 |4.Whether it is used for factory purpose or for your personal use?| |
 |5.Whether it should draw the shading or outline is enough?| |
-
-
-1.What should be the weight of the robot?	
-2. How many hours does the robot work?	             Identify  constraints
-3. What can be the size of the robot?	
-4. What kind of component the robot should use to draw? (pen ,pencil, sketch pen ,color pencil)	
-5.Whether it has lighting system to indicate on/off mechanism?	
-	
-
-1. Whether it should notify if something goes wrong with the system?	
-2. Whether it should sense the paper and drawing component?	            Establish functions
-3. Whether	
-4. Whether it should work on the source of electricity or an inbuilt battery?	
-5. Whether it should scan the design or it should be sent through other media?	
+|                                                          | |
+|1.What should be the weight of the robot?||	
+|2. How many hours does the robot work?|Identify  constraints|
+|3. What can be the size of the robot?||
+|4. What kind of component the robot should use to draw? (pen ,pencil, sketch pen ,color pencil)||	
+|5.Whether it has lighting system to indicate on/off mechanism?	||
+|                                                              ||
+|1. Whether it should notify if something goes wrong with the system?||	
+|2. Whether it should sense the paper and drawing component?|Establish functions|
+|3. Whether||
+|4. Whether it should work on the source of electricity or an inbuilt battery?||	
+|5. Whether it should scan the design or it should be sent through other media?||
 
 
 
 Following was the information obtained through basic research and customer interaction
 
 
-    Observation and from Lit 
-                  survey	            Requirements
-1.Based on the weight that a person can carry easily 	The robot’s weight should not exceed 
-3000gm
-2.Based on the cost of competing products in the market 	Cost of the robot should lie within the range less than 4000
-3. Robot should be safe to for age group beginning from 12 years	Robot must be suitable for age group above 12 years
-4.Robot should not have any sharp edges	Robot should be built with safety measures
-5.Robot should have lighting mechanism to indicate on/off	on/off mechanism saves power
+|Observation and from Lit survey|Requirements|
+|-------------------------------|------------|
+|1.Based on the weight that a person can carry easily|The robot’s weight should not exceed 3000gm|
+|2.Based on the cost of competing products in the market|Cost of the robot should lie within the range less than 4000|
+|3. Robot should be safe to for age group beginning from 12 years|Robot must be suitable for age group above 12 years|
+|4.Robot should not have any sharp edges|Robot should be built with safety measures|
+|5.Robot should have lighting mechanism to indicate on/off|on/off mechanism saves power|
 
 
 1.1 Prepare a list of design objectives
@@ -72,10 +64,12 @@ Following was the information obtained through basic research and customer inter
 1.2   Prioritize the identified design objectives
 
 Priority among various objective is set through a technique called pair-wise comparesionchart (PCC).
-     Goals	Safety	Cost efficient 	User friendly	Score
-Safety	        ***	          1	         1	         2  
-Affordable	           0	        ***	         1	         1
-User friendly	           0 	           0	        ***	         0
+
+|Goals|Safety|Cost efficient|User friendly|Score|
+|-----|------|--------------|-------------|-----|
+|Safety|***|1|1|2|
+|Affordable|0|***|1|1|
+|User friendly	|           0 	   |        0|	        ***|	         0|
 
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows:-
