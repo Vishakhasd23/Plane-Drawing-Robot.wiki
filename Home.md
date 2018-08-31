@@ -53,6 +53,7 @@ Fig. 1.1Official signature machine[3]
 
 
 ## 2.Artwork Machine:
+
 This machine is useful for making arts on papers, clothes(like t-shirts, bedsheets), walls, etc. It works on the instructions given by the computer which is feeded in it by the user.
 ![](https://www.researchgate.net/profile/Sumit_Pandey6/publication/304215840/figure/fig4/AS:375518173122563@1466541917503/Drawing-machines-and-artwork-created-in-workshop-3.png)
 
