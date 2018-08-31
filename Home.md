@@ -143,16 +143,14 @@ Fig.1.11 servo-arm drawing robot[3]
 
 
 Table 1. information on components or parts used in the device
-Sl, No.	Components or Parts used 	Mechanism/working Principle identified 	
-Links
-	Electronics 	Mechanical 	Electronics 	Mechanical 	
-1	Arduino  uno	Nuts and bolts 	It   is  an  open source  electronic  platform  based  on easy  use  of  hardware and  software 	A screw is a mechanism 	https://www.instructables.com/id/Drawing-Robot/
 
-2	PCB or bread board	Pen holder 	Providing power supply to the circuit	Friction 	https://www.instructables.com/id/Drawing-Robot/
-
-3	Power supply (5V adaptor with 2A current )	2X  caster wheels 	To step down the AC voltage  to low  DC voltage	Uses transformer in it to reduce the voltage	https://www.instructables.com/id/Drawing-Robot/
-
-4	Servo motors	Mechanix kit 	An automatic device that uses error-sensing negative feedback to correct the action of a mechanism 		https://www.instructables.com/id/Drawing-Robot/
+|Sl, No.|Components or Parts used||Mechanism/working Principle identified||Links|
+|-------|-------------|----------|-----------------|---------------------|-----|
+|	|Electronics|Mechanical|Electronics|Mechanical| 	
+|1|Arduino uno|	Nuts and bolts| It   is  an  open source  electronic  platform  based  on easy  use  of  hardware and  software| A screw is a mechanism|https://www.instructables.com/id/Drawing-Robot/|
+|2|PCB or bread board|Pen holder|Providing power supply to the circuit|Friction	|https://www.instructables.com/id/Drawing-Robot/|
+|3|Power supply (5V adaptor with 2A current )|2X  caster wheels|To step down the AC voltage  to low  DC voltage|Uses transformer in it to reduce the voltage|https://www.instructables.com/id/Drawing-Robot/|
+|4|Servo motors|Mechanix kit|An automatic device that uses error-sensing negative feedback to correct the action of a mechanism||https://www.instructables.com/id/Drawing-Robot/|
 
 
 
@@ -176,28 +174,37 @@ Arduino  is a microcontroller board.It consists of 14   input / output  pins in 
 
 ## 2. Soldering iron:
 This  tool   is   a hand  tool  used  for  soldering.It  melts  the solder  by  supplying   heat which  helps  in joining  of  the  workpieces.It  consists  of    heated  metal  tip  and  an insulated  tip.
- 
+
+![](https://www.amplifiedparts.com/sites/default/files/uc_products/s-tsp40l_0_4.png)
+
 Fig.3 Soldering Machine[3]
 
 
 ## 3.Soldering  wire:
 Silver is used as a soldering wire. This wire  is used  in  soldering  alloys and to create   strong  joints . A  lead – free solder is  made of tin and copper.SnCu ( Sn -  tin  ,  Cu -  copper  )  is   always  used  as  lead – free  solder.With  melting  range  below  840 degree  farenheit (  450  degree  centigrade )  where a metal alloy  is melted to join  the  metallic surfaces.
- 
+
+![](https://img.staticbg.com/thumb/view/oaupload/banggood/images/5F/26/7a45e164-b76a-4b74-82d8-11ac661d1f88.jpg)
+
 Fig.4 Soldering Wire[3]
 
 ## 4.Drilling  machine:
 In  materials  it is  used  as  a  hole making  machine  in   various  materials .
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTctEMVK33FMt05kWPYxUyJ0-_Ji7bvFytAcwsZCgguCNUsDxrM)
  
 Fig.5 Drilling Machine[3]
 
 ## 5.Nuts and Bolts :
 These   two  are  used  to join  two materials  or machines  together. Bolt  is  also  known  as   a   screw. A  bolt  can  be  used  without  a  nut .  Whereas   a nut  cannot  be  used   without  a  bolt. It  is  a  fundamental  component  in  various  construction  projects  to  maintain  a strong  bond  which  can  last  for  a longer  time   so   that  it doesn’t  loosens  the parts.  A screw  is  a  mechanism  that  converts  rotational  motion to  linear  motion. 
- 
+
+![](https://cdn-images-1.medium.com/max/1400/1*PWV8wLmTH2DwQ61rAktTig.jpeg)
+
 Fig.6 Nuts and Bolts[3]
 
 ## 6.   Caster wheels:
 These  wheels  help  in  the  movement  of the  machine  so  that it can  draw  geometrical  figures. It also helps  in support  and  balance .
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfhUv8aIwiRJcwZ-K2pJXwk5kv7-TIWVol0cEd3_DTgsVSvZOgFw)
  
 Fig.7 Caster Wheels[3]
 
@@ -205,11 +212,13 @@ Fig.7 Caster Wheels[3]
 
 ## 7.PCB   ( Printed  Circuit Board )  or  Breadboard  :
 
-
-
-
+![](https://d1ca4yhhe0xc0x.cloudfront.net/Files/7300/7/basic-LED-circuit.jpg)
   
-Fig.8.1 breadboard[2]                                           Fig .8.2 printed circuit board[2]
+Fig.8.1 breadboard[2]
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFaNdKHk6xc9mBPwoAse1MyG4b_Dngnqh09hibBU-j6l0FPYTx)
+
+Fig .8.2 printed circuit board[2]
 
 This  board  is  used  as  a  base  for  making  electronic  prototypes .It is  a polished  piece of wood . This  board is  reusable  and  doesn’t require  soldering.These  boards  are popular  in technological universities  for  making  prototypes .
 
@@ -282,18 +291,18 @@ Total  cost Rs.1900
 # References
 
 
-[1] 	“axidraw,” [Online]. Available: https://www.axidraw.com. [Accessed 31 august 2018].
-[2] 	 2018 june 12. [Online]. Available: https:/en.wikipedia.org. [Accessed 30 august 2018].
-[3] 	 [Online]. Available: https://www.bing.com. [Accessed 29 august 2018].
-[4] 	l. garg, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 30 august 2018].
-[5] 	m. box, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 30 august 2018].
-[6] 	m. box, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 30 august 2018].
-[7] 	robseib, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 30 august 2018].
-[8] 	mertarduino, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 31 august 2018].
-[9] 	mateo, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 31 august 2018].
-[10] 	 acieta , [Online]. Available: https://www.acieta.com. [Accessed 30 august 2018].
-[11] 	D. A. Chris Poole, 29 March 2017. [Online]. Available: http://www.fabricator.com.
-[12] 	M. W. Shota Nasu, “IEEE Xplore,” 26 january 2016. [Online]. Available: https://ieeexplore.ieee.org. [Accessed 28 08 2018].
+[1] 	“axidraw,” [Online]. Available: https://www.axidraw.com. [Accessed 31 august 2018].<br>
+[2] 	 2018 june 12. [Online]. Available: https:/en.wikipedia.org. [Accessed 30 august 2018].<br>
+[3] 	 [Online]. Available: https://www.bing.com. [Accessed 29 august 2018].<br>
+[4] 	l. garg, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 30 august 2018].<br>
+[5] 	m. box, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 30 august 2018].<br>
+[6] 	m. box, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 30 august 2018].<br>
+[7] 	robseib, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 30 august 2018].<br>
+[8] 	mertarduino, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 31 august 2018].<br>
+[9] 	mateo, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 31 august 2018].<br>
+[10] 	 acieta , [Online]. Available: https://www.acieta.com. [Accessed 30 august 2018].<br>
+[11] 	D. A. Chris Poole, 29 March 2017. [Online]. Available: http://www.fabricator.com.<br>
+[12] 	M. W. Shota Nasu, “IEEE Xplore,” 26 january 2016. [Online]. Available: https://ieeexplore.ieee.org. [Accessed 28 08 2018].<br>
 [13] 	 18 november 2016. [Online]. Available: hhtps://en.wikipedia.org. [Accessed 29 august 2018].
 
 
