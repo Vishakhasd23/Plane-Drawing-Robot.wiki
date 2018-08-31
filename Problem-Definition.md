@@ -27,13 +27,17 @@ Robot artist
 |3.What other features you expect?| |
 |4.Whether it is used for factory purpose or for your personal use?| |
 |5.Whether it should draw the shading or outline is enough?| |
-|                                                          | |
+
+|Questions such as|This question helps the designer to|
+|-----------------|-----------------------------------|
 |1.What should be the weight of the robot?||	
 |2. How many hours does the robot work?|Identify  constraints|
 |3. What can be the size of the robot?||
 |4. What kind of component the robot should use to draw? (pen ,pencil, sketch pen ,color pencil)||	
 |5.Whether it has lighting system to indicate on/off mechanism?	||
-|                                                              ||
+
+|Questions such as|This question helps the designer to|
+|-----------------|-----------------------------------|
 |1. Whether it should notify if something goes wrong with the system?||	
 |2. Whether it should sense the paper and drawing component?|Establish functions|
 |3. Whether||
