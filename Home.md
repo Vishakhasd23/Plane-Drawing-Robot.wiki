@@ -318,12 +318,12 @@ Fig 13. Robots working during manufacturing of cars[10]
 
 
 # 7.Calculate cost estimation for the existing solution.
-|1.|arduino|Rs.300|
+|1.|Arduino|Rs.300|
 |--|-------|------|
-|2.|bread board|Rs.100|
-|3.|power supply and USB|Rs.300|
-|4.|nuts and bolts|Rs.100|
-|5.|servo motor|Rs.800|
+|2.|Bread board|Rs.100|
+|3.|Power supply and USB|Rs.300|
+|4.|Nuts and Bolts|Rs.100|
+|5.|Servo motor|Rs.800|
 |6.|Caster wheels|Rs.300|
 
 Total  cost Rs.1900
