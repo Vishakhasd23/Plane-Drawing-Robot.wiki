@@ -1,4 +1,4 @@
-# PHASE1. PROBLEM DEFINITION
+# PROBLEM DEFINITION
 
 ## CASE STUDY
 
@@ -19,6 +19,7 @@ Robot artist
 
 ## 4. Users:
  Common people
+
 
 |Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
@@ -44,8 +45,6 @@ Robot artist
 |4. Whether it should work on the source of electricity or an inbuilt battery?||	
 |5. Whether it should scan the design or it should be sent through other media?||
 
-
-
 Following was the information obtained through basic research and customer interaction
 
 
@@ -58,14 +57,14 @@ Following was the information obtained through basic research and customer inter
 |5.Robot should have lighting mechanism to indicate on/off|on/off mechanism saves power|
 
 
-1.1 Prepare a list of design objectives
+## 1.1 Prepare a list of design objectives
 
 1. Robot must be made safe (use of no sharp edges).
 2. Robot should be affordable(less initial cost, low maintenance)
 3. Robot should be user friendly (easy to use, easy to carry)
 
 
-1.2   Prioritize the identified design objectives
+## 1.2 Prioritize the identified design objectives
 
 Priority among various objective is set through a technique called pair-wise comparesionchart (PCC).
 
@@ -77,9 +76,9 @@ Priority among various objective is set through a technique called pair-wise com
 
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows:-
-“In an art and craft supply store there is need for a machine which draws given shape and patterns on a paper for further use which should be safe, affordable  and user friendly .This robot is useful for factory purpose and robot should draw only the outline .”
+“In an art and craft supply store there is need for a machine which draws given shape and patterns on a paper for further use which should be safe, affordable  and user friendly .This robot must be useful for factory purpose and robot should draw only the outline .”
 
-1.3 Identify constraints
+## 1.3 Identify constraints
 
 1. Cost of the robot should be less than Rs.4000.
 2. Robot should not exceed 3000gm.
@@ -87,9 +86,9 @@ Based on the information gathered through interaction with client, initial surve
 4. Robot should draw shapes and patterns instructed by the designer.
 
 
-Revised problem definition:” In an art and craft supply store there is a need for a machine which draws given shape and patterns on a paper for further use which should be safe, affordable user friendly and robot is useful for factory purpose and robot should draw only the outline and cost of the robot should be less than 4000 and robot‘s weight should not exceed 3000gm and it should only draw shape and patterns instructed by the designer .
+Revised problem definition:” In an art and craft supply store there is a need for a machine which draws given shape and patterns on a paper for further use which should be safe, affordable user friendly and robot must be useful for factory purpose. Robot should draw only the outline and cost of the robot should be less than Rs.4000 and weight of the robot should not exceed 3000gm and it should draw shape and patterns instructed by the designer .
 
-1.4 Identify functions
+## 1.4 Identify functions
 
 1. Robot should sense the paper and whether the marker is present or not.
 2. Robot should give notification if system goes wrong.
@@ -99,7 +98,7 @@ Revised problem definition:” In an art and craft supply store there is a need 
 
 
 
-Revised problem definition:-“In an art and craft supply store there is a need for a machine which draws given shape and patterns on paper for further use which should be safe, affordable, user friendly. Robot should be useful for factory purpose and it should draw only the outline. Cost of the robot should be less than 4000 and weight of robot should not exceed 3000gm.Robot should work at least for 3 hours and  it should  draw shape and pattern give by the designer.Robot should sense the presence of paper and markerand should give notification if system goes wrong.Robot should run automatically and should have lighting system to indicate on/off mechanism.”
+Revised problem definition:-“In an art and craft supply store there is a need for a machine which draws given shape and patterns on paper for further use which should be safe, affordable, user friendly. Robot must be useful for factory purpose and it should draw only the outline. Cost of the robot should be less than Rs.4000 and weight of robot should not exceed 3000gm. Robot should work at least for 3 hours and  it should  draw shape and pattern give by the designer.Robot should sense the presence of paper and marker and should give notification if system goes wrong.Robot should run automatically and should have lighting system to indicate on/off mechanism.”
 
 
 
