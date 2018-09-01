@@ -317,7 +317,7 @@ Fig 13. Robots working during manufacturing of cars[10]
 
 
 
-# 7.Calculate cost estimation for the existing solution.
+# 7.Cost estimation for the existing solution.
 |1.|Arduino|Rs.300|
 |--|-------|------|
 |2.|Bread board|Rs.100|
