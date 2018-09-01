@@ -275,23 +275,23 @@ This motor allows precise control  angular position ,  linear position  ,  accel
  # 5.Direct solutions available  for  the  need  statement:
 
 ## 1.Steps for making of mechanical part :
-1.In  each  horns  drill  two  holes  in   such  a  way  that  the  distance between them   is   same  for all the horns 
+1.In  each  horns  drill  two  holes  in   such  a  way  that  the  distance between them   is   same  for all the horns.[4] 
 
-2.To  make  a  rigid  support  at one end, make  four  appropriate  holes with  same  and  appropriate distances  and  screw  the  servos  and  then  attach  to the  box. This  setup  will be useful in giving  rigid support.
+2.To  make  a  rigid  support  at one end, make  four  appropriate  holes with  same  and  appropriate distances  and  screw  the  servos  and  then  attach  to the  box. This  setup  will be useful in giving  rigid support.[4]
 
-3.With  a  distance  of   approx.  20cm    join  combinations   of   aluminium  stripes  from  the  kit   to  any  two  horns.
+3.With  a  distance  of   approx.  20cm    join  combinations   of   aluminium  stripes  from  the  kit   to  any  two  horns.[4]
 
-4.To   one  servo   attach  one  horn  with rigid support  and  fix  the   other horn  to  the  other  servo   and before fixing  these  horns  make  sure that the   servos are  at  90 degrees   such  that  the  rigid  servo  is  parallel  to   the  stripes  and  free  end  servo  in  a  perpendicular  position.
+4.To   one  servo   attach  one  horn  with rigid support  and  fix  the   other horn  to  the  other  servo   and before fixing  these  horns  make  sure that the   servos are  at  90 degrees   such  that  the  rigid  servo  is  parallel  to   the  stripes  and  free  end  servo  in  a  perpendicular  position.[4]
 
-5.Take  two  15 cm  longest  stripes   from  the  mechanix  kit  , now  attach  those  stripes   to  the  lower  end  of  the   free  end  servo  parallel to it.
+5.Take  two  15 cm  longest  stripes   from  the  mechanix  kit  , now  attach  those  stripes   to  the  lower  end  of  the   free  end  servo  parallel to it.[4]
 
-6.Now  fix  the  caster  wheel   at  the  bottom  of  the  arm  using  a  pen which  is   constructed  in  the  previous  step   which  helps  in  support  and balance.
+6.Now  fix  the  caster  wheel   at  the  bottom  of  the  arm  using  a  pen which  is   constructed  in  the  previous  step   which  helps  in  support  and balance.[4]
 
-7.at  the  end  of  the  last  step   the  last  servo  should  be  attached  with  feviquick or  glue  which  makes  it rigid  to  support.
+7.at  the  end  of  the  last  step   the  last  servo  should  be  attached  with  feviquick or  glue  which  makes  it rigid  to  support.[4]
 
-8.A  stripe  of  appropriate  length   and  clothespin  ,  attach  the  pen  to the  servo    where  the  distance  between  the  free  horn  end  and  the  pen tip  should  be  approx 20cm.
+8.A  stripe  of  appropriate  length   and  clothespin  ,  attach  the  pen  to the  servo    where  the  distance  between  the  free  horn  end  and  the  pen tip  should  be  approx 20cm.[4]
 
-9.Fig.11.1 shows a ready designing machine with parts such as, Servo with rigid base, Free end servo, Caster wheels, Pen holder, Pen tip, Horns, Aluminium strips.all parts are well fixed with nuts and bolts.
+9.Fig.11.1 shows a ready designing machine with parts such as, Servo with rigid base, Free end servo, Caster wheels, Pen holder, Pen tip, Horns, Aluminium strips.all parts are well fixed with nuts and bolts.[4]
 
 ![](https://cdn.instructables.com/FNM/WO62/I10JLLU5/FNMWO62I10JLLU5.LARGE.jpg)
 
@@ -344,9 +344,6 @@ Total  cost Rs.1900
 [8] 	mertarduino, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 31 august 2018].<br>
 [9] 	mateo, “instructables,” [Online]. Available: https://www.instructables.com. [Accessed 31 august 2018].<br>
 [10] 	 acieta , [Online]. Available: https://www.acieta.com. [Accessed 30 august 2018].<br>
-[11] 	D. A. Chris Poole, 29 March 2017. [Online]. Available: http://www.fabricator.com.<br>
-[12] 	M. W. Shota Nasu, “IEEE Xplore,” 26 january 2016. [Online]. Available: https://ieeexplore.ieee.org. [Accessed 28 08 2018].<br>
-[13] 	 18 november 2016. [Online]. Available: https://en.wikipedia.org. [Accessed 29 august 2018].
 
 
 
