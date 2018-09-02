@@ -48,7 +48,7 @@ This machine was designed by “John Isaac Hawkins” in 1803 which is very usef
 
 ![](https://cdn.evilmadscientist.com/catalog/emskits/axidraw/site/640v3/blogPhotos/1@2x.jpg)
 
-                                     Fig.1.1 Official signature machine[3]
+                               Fig.1.1 Official signature machine[3]
 
 
 
