@@ -78,7 +78,7 @@ The mechanical components used in this project are mechanix kit , nuts and bolts
 
 ![](https://cdn.instructables.com/FJF/5Q7D/I10JLLU7/FJF5Q7DI10JLLU7.LARGE.jpg) 
 
-                                               Fig.1.4 drawing bot project[3]
+                                  Fig.1.4 drawing bot project[3]
 
 
 
@@ -295,7 +295,7 @@ This motor allows precise control  angular position ,  linear position  ,  accel
 
 ![](https://cdn.instructables.com/FNM/WO62/I10JLLU5/FNMWO62I10JLLU5.LARGE.jpg)
 
-                                          Fig.12 Ready Designing Machine[3]
+                                Fig.12 Ready Designing Machine[3]
 
 NOTE : During  construction  the  two  should  be in mind  as  distance  between  them should  be  20cm  and calibration  has to be  done  properly.
 
