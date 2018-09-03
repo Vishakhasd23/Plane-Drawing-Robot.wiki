@@ -87,7 +87,7 @@ Based on the information gathered through interaction with client, initial surve
 4. Robot should draw shapes and patterns instructed by the designer.
 
 
-## Revised problem definition:”
+## Revised problem definition:
  In an art and craft supply store there is a need for a machine which draws given shape and patterns on a paper for further use which should be safe, affordable user friendly and robot must be useful for factory purpose. Robot should draw only the outline and cost of the robot should be less than Rs.4000 and weight of the robot should not exceed 3000gm and it should draw shape and patterns instructed by the designer .
 
 ## 1.4 Identify functions
