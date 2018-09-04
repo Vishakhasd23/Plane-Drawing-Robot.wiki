@@ -12,4 +12,38 @@
 |Usecase 3: Sensors|Subfunctions List-To sense presence of Paper, Pen, Light|
 |Usecase 4: Battery|Subfunctions List-To starts/stop robot,to process commands|
 
+## Inputs,Outputs of the system and Black box model:
 
+|Inputs|Outputs|
+|------|-------|
+|1.Instructions in Firmware|1.Device performs basic output functions|
+|2.Pen|2.To draw sketch of given design|
+|3.Switches|3.To on/off robot|
+|4.	|4.
+ 
+## Glass box representation of the above system:
+
+## Morphological chart by exploring the other alternative means of achieving the subfunctions: 
+
+|Function|Mean1|Mean2|Mean3|Mean4|
+|--------|-----|-----|-----|-----|
+|1.Movement|Caster wheels|Rollers|Linkage mechanism|Frictionless|
+|2.Working of robot|Batteries|Remote control|Charging|Electricity|
+|3.Designs|Spiral|3D|Shapes like square, circle,etc|Alphabets|
+|4.|||||				
+	
+## Conceptual Models 		
+Concept 1
+
+Concept 2
+
+Concept 3
+
+Concept 4
+	
+				
+				
+				
+
+
+ 
