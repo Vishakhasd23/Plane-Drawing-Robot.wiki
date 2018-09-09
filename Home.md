@@ -48,7 +48,7 @@ This machine was designed by “John Isaac Hawkins” in 1803 which is very usef
  
 ![11](https://user-images.githubusercontent.com/42475717/45267791-74702c00-b428-11e8-84a2-f516c602be6f.PNG)
 
-                               Fig.1.1 Official signature machine[3]
+                                              Fig.1.1 Official signature machine[3]
 
 
 
@@ -58,7 +58,7 @@ This machine is useful for making arts on papers, clothes(like t-shirts, bedshee
 
 ![12](https://user-images.githubusercontent.com/42475717/45267792-74702c00-b428-11e8-9f75-6c0531c612e6.PNG)
                                   
-                                 Fig.1.2 Artwork Machine[3]
+                                                   Fig.1.2 Artwork Machine[3]
 
 
 
@@ -67,7 +67,7 @@ The mechanism  used in making designing machines can be used for other mechanism
 
  ![13](https://user-images.githubusercontent.com/42475717/45267793-75a15900-b428-11e8-9ac9-b83e04c98f8f.PNG)
 
-     Fig.1.3 Fabrication[3]
+                                                        Fig.1.3 Fabrication[3]
 
 
 
@@ -79,7 +79,7 @@ The mechanical components used in this project are mechanix kit , nuts and bolts
  
 ![14](https://user-images.githubusercontent.com/42475717/45267794-75a15900-b428-11e8-85c8-bd5db2835e88.PNG)
 
-                                  Fig.1.4 drawing bot project[3]
+                                                 Fig.1.4 drawing bot project[3]
 
 
 
@@ -92,7 +92,7 @@ Pen has attributes like onand off mechanism, change color or width of pointer. T
 
  ![15](https://user-images.githubusercontent.com/42475717/45267795-7639ef80-b428-11e8-8017-503b52344f51.PNG)
 
-                   Fig.1.5 turtle drawing robot[3]
+                                                  Fig.1.5 turtle drawing robot[3]
 
 
 
@@ -106,7 +106,7 @@ https://www.instructables.com/id/DFRobot-Turtle-Robot/
  
 ![16](https://user-images.githubusercontent.com/42475717/45267796-76d28600-b428-11e8-872b-c1914735bcd6.PNG)
 
-Fig.1.6 arduino drawing robot[3]
+                                                 Fig.1.6 arduino drawing robot[3]
 
 
 
@@ -119,7 +119,7 @@ https://www.instructables.com/id/Lego-Spirographer-V10/
 
  ![17](https://user-images.githubusercontent.com/42475717/45267797-7803b300-b428-11e8-9ab1-7b2038ced77d.PNG)
  
-      Fig.1.7 spirography robot[3]
+                                                Fig.1.7 spirography robot[3]
 
 
 
@@ -134,8 +134,8 @@ https://www.youtube.com/watch?v=T0jwdrgVBBc&vl=en
 
  ![18](https://user-images.githubusercontent.com/42475717/45267798-789c4980-b428-11e8-9e0b-41791ef5f5cd.PNG)
  
-              Fig.1.8 plotter drawing robot [3]
-
+                                                  Fig.1.8 plotter drawing robot [3]
+ 
 
 
 ## 6)Servo Arm Drawing Robot:
@@ -149,7 +149,7 @@ https://www.youtube.com/watch?v=3_krUnJrNpU
 
  ![19](https://user-images.githubusercontent.com/42475717/45267799-7934e000-b428-11e8-9b82-003b08931ab1.PNG)
 
-               Fig.1.9 servo-arm drawing robot[3]
+                                               Fig.1.9 servo-arm drawing robot[3]
 
 
 
@@ -171,40 +171,41 @@ Table 1. information on components or parts used in the device
 
 Arduino  is a microcontroller board.It consists of 14   input / output  pins in which  6 are used  as  PWM ( Pulse Width  Modulation )  outputs  and  also  has  6 analog inputs.This component  can  be  powered  by  USB (Universal   Serial  Bus )  or   with  an  external  power supply.It supports  Windows , Mac OS X or  Linux.It has all features  needed to control  or support  the microcontroller ; connect it to computer  with  USB  cable.
 
- 
- 
-              fig.2.1 Arduino[3]
+ ![20](https://user-images.githubusercontent.com/42475717/45267947-74712b80-b42a-11e8-9a94-74262224ae83.PNG)
 
-![](https://cdn.instructables.com/FDT/0F98/I10JLL70/FDT0F98I10JLL70.LARGE.jpg)
+                                                      fig.2.1 Arduino[3]
 
-                          Fig.2.2 Electronic Parts Of Arduino[3]
+ ![21](https://user-images.githubusercontent.com/42475717/45267949-75a25880-b42a-11e8-9bed-731274fbff9e.PNG)
+
+                                       Fig.2.2 Electronic Parts Of Arduino[3]
 
 
 
 ## 2. Soldering iron:
 This  tool   is   a hand  tool  used  for  soldering.It  melts  the solder  by  supplying   heat which  helps  in joining  of  the  workpieces.It  consists  of    heated  metal  tip  and  an insulated  tip.
 
-![](https://www.amplifiedparts.com/sites/default/files/uc_products/s-tsp40l_0_4.png)
+ ![22](https://user-images.githubusercontent.com/42475717/45267952-76d38580-b42a-11e8-9c75-8db7c6dedf60.PNG)
 
-                                    Fig.3 Soldering Machine[3]
+                                                   Fig.3 Soldering Machine[3]
 
 
 
 ## 3.Soldering  wire:
 Silver is used as a soldering wire. This wire  is used  in  soldering  alloys and to create   strong  joints . A  lead – free solder is  made of tin and copper.SnCu ( Sn -  tin  ,  Cu -  copper  )  is   always  used  as  lead – free  solder.With  melting  range  below  840 degree  farenheit (  450  degree  centigrade )  where a metal alloy  is melted to join  the  metallic surfaces.
 
-![](https://img.staticbg.com/thumb/view/oaupload/banggood/images/5F/26/7a45e164-b76a-4b74-82d8-11ac661d1f88.jpg)
+ ![23](https://user-images.githubusercontent.com/42475717/45267953-776c1c00-b42a-11e8-94ce-79d42cbd75de.PNG)
 
-           Fig.4 Soldering Wire[3]
+                                                   Fig.4 Soldering Wire[3]
 
 
 
 ## 4.Drilling  machine:
 In  materials  it is  used  as  a  hole making  machine  in   various  materials .
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTctEMVK33FMt05kWPYxUyJ0-_Ji7bvFytAcwsZCgguCNUsDxrM)
- 
-            Fig.5 Drilling Machine[3]
+ ![24](https://user-images.githubusercontent.com/42475717/45267954-776c1c00-b42a-11e8-9e05-338523f5181e.PNG)
+
+
+                                                    Fig.5 Drilling Machine[3]
 
 
 
@@ -213,15 +214,15 @@ These   two  are  used  to join  two materials  or machines  together. Bolt  is 
  
  ![25](https://user-images.githubusercontent.com/42475717/45267800-79cd7680-b428-11e8-92fd-d0fef46fe6fb.PNG)
 
-     Fig.6 Nuts and Bolts[3]
-
+                                                     Fig.6 Nuts and Bolts[3]
+  
 
 
 ## 6.   Caster wheels:
 These  wheels  help  in  the  movement  of the  machine  so  that it can  draw  geometrical  figures. It also helps  in support  and  balance .
   ![26](https://user-images.githubusercontent.com/42475717/45267801-7a660d00-b428-11e8-9b3d-83400bdf6c08.PNG)
  
-      Fig.7 Caster Wheels[3]
+                                                   Fig.7 Caster Wheels[3]
 
 
 
@@ -229,13 +230,13 @@ These  wheels  help  in  the  movement  of the  machine  so  that it can  draw  
 
  ![27](https://user-images.githubusercontent.com/42475717/45267802-7b973a00-b428-11e8-9e88-e6c2dabed550.PNG)
   
-               Fig.8.1 Breadboard[2]
-
+                                                   Fig.8.1 Breadboard[2]
+ 
 
  
 ![28](https://user-images.githubusercontent.com/42475717/45267804-7c2fd080-b428-11e8-951f-50c3e6e5352c.PNG)
 
-            Fig.8.2 Printed circuit board[2]
+                                               Fig.8.2 Printed circuit board[2]
 
 This  board  is  used  as  a  base  for  making  electronic  prototypes .It is  a polished  piece of wood . This  board is  reusable  and  doesn’t require  soldering.These  boards  are popular  in technological universities  for  making  prototypes .
 
@@ -245,7 +246,7 @@ This  board  is  used  as  a  base  for  making  electronic  prototypes .It is  
  
 ![29](https://user-images.githubusercontent.com/42475717/45267805-7cc86700-b428-11e8-94a0-9b4f86ec189f.PNG)
  
-     Fig.9 Adapter for power supply[3]
+                                              Fig.9 Adapter for power supply[3]
 
 It converts  the  current  from  a source  to   the  correct   voltage  , frequency and   current. It   is  a  device  which  supplies  electric  current. 
 
@@ -255,7 +256,7 @@ It converts  the  current  from  a source  to   the  correct   voltage  , freque
 
  ![30](https://user-images.githubusercontent.com/42475717/45267806-7d60fd80-b428-11e8-916e-1bea3726a075.PNG)
 
-     Fig.10 USB Cables[3]
+                                                    Fig.10 USB Cables[3]
 
 This  makes  a  connection between two devices  to  share information  ,  power  ,  and  communication too  which  establishes  specifications  for  connectors  and  cables. 
 
@@ -265,8 +266,8 @@ This  makes  a  connection between two devices  to  share information  ,  power 
 
  ![31](https://user-images.githubusercontent.com/42475717/45267807-7df99400-b428-11e8-8d20-05ae553c1aa3.PNG))
 
-      Fig.11 Servo Motor[3]
-
+                                                 Fig.11 Servo Motor[3]
+   
 
 This motor allows precise control  angular position ,  linear position  ,  acceleration  and  velocity . It  is   rotatory  actuator  or  also  a linear actuator. It  controls  motion  and final  position   which  uses  position  feedback .
 
@@ -295,7 +296,7 @@ This motor allows precise control  angular position ,  linear position  ,  accel
 
  ![32](https://user-images.githubusercontent.com/42475717/45267808-7e922a80-b428-11e8-916c-0ec1b619c4df.PNG)
 
-                                Fig.12 Ready Designing Machine[3]
+                                                   Fig.12 Ready Designing Machine[3]
 
 NOTE : During  construction  the  two  should  be in mind  as  distance  between  them should  be  20cm  and calibration  has to be  done  properly.
 
@@ -314,7 +315,7 @@ This helps reducing of  warranty  costs  and improving  the quality.It increases
  
  ![33](https://user-images.githubusercontent.com/42475717/45267809-7e922a80-b428-11e8-9200-cf10c0874a37.PNG)
 
-Fig 13. Robots working during manufacturing of cars[10]
+                                   Fig 13. Robots working during manufacturing of cars[10]
 
 
 
