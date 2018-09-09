@@ -48,7 +48,7 @@ This machine was designed by “John Isaac Hawkins” in 1803 which is very usef
  
 ![11](https://user-images.githubusercontent.com/42475717/45267791-74702c00-b428-11e8-84a2-f516c602be6f.PNG)
 
-                                    Fig.1.1 Official signature machine[3]
+                               Fig.1.1 Official signature machine[3]
 
 
 
@@ -58,7 +58,7 @@ This machine is useful for making arts on papers, clothes(like t-shirts, bedshee
 
 ![12](https://user-images.githubusercontent.com/42475717/45267792-74702c00-b428-11e8-9f75-6c0531c612e6.PNG)
                                   
-                                         Fig.1.2 Artwork Machine[3]
+                                    Fig.1.2 Artwork Machine[3]
 
 
 
@@ -67,7 +67,7 @@ The mechanism  used in making designing machines can be used for other mechanism
 
  ![13](https://user-images.githubusercontent.com/42475717/45267793-75a15900-b428-11e8-9ac9-b83e04c98f8f.PNG)
 
-                                              Fig.1.3 Fabrication[3]
+                                         Fig.1.3 Fabrication[3]
 
 
 
@@ -79,7 +79,7 @@ The mechanical components used in this project are mechanix kit , nuts and bolts
  
 ![14](https://user-images.githubusercontent.com/42475717/45267794-75a15900-b428-11e8-85c8-bd5db2835e88.PNG)
 
-                                       Fig.1.4 drawing bot project[3]
+                                  Fig.1.4 drawing bot project[3]
 
 
 
@@ -92,7 +92,7 @@ Pen has attributes like onand off mechanism, change color or width of pointer. T
 
  ![15](https://user-images.githubusercontent.com/42475717/45267795-7639ef80-b428-11e8-8017-503b52344f51.PNG)
 
-                                        Fig.1.5 turtle drawing robot[3]
+                                   Fig.1.5 turtle drawing robot[3]
 
 
 ## 3)Arduino Drawing Robot:
@@ -105,7 +105,7 @@ https://www.instructables.com/id/DFRobot-Turtle-Robot/
  
 ![16](https://user-images.githubusercontent.com/42475717/45267796-76d28600-b428-11e8-872b-c1914735bcd6.PNG)
 
-                                       Fig.1.6 arduino drawing robot[3]
+                                  Fig.1.6 arduino drawing robot[3]
 
 
 
@@ -118,7 +118,7 @@ https://www.instructables.com/id/Lego-Spirographer-V10/
 
  ![17](https://user-images.githubusercontent.com/42475717/45267797-7803b300-b428-11e8-9ab1-7b2038ced77d.PNG)
  
-                                      Fig.1.7 spirography robot[3]
+                                 Fig.1.7 spirography robot[3]
 
 
 
@@ -133,7 +133,7 @@ https://www.youtube.com/watch?v=T0jwdrgVBBc&vl=en
 
  ![18](https://user-images.githubusercontent.com/42475717/45267798-789c4980-b428-11e8-9e0b-41791ef5f5cd.PNG)
  
-                                         Fig.1.8 plotter drawing robot [3]
+                                    Fig.1.8 plotter drawing robot [3]
  
 
 
@@ -148,7 +148,7 @@ https://www.youtube.com/watch?v=3_krUnJrNpU
 
  ![19](https://user-images.githubusercontent.com/42475717/45267799-7934e000-b428-11e8-9b82-003b08931ab1.PNG)
 
-                                     Fig.1.9 servo-arm drawing robot[3]
+                                Fig.1.9 servo-arm drawing robot[3]
 
 
 
@@ -172,7 +172,7 @@ Arduino  is a microcontroller board.It consists of 14   input / output  pins in 
 
  ![20](https://user-images.githubusercontent.com/42475717/45267947-74712b80-b42a-11e8-9a94-74262224ae83.PNG)
 
-                                             fig.2.1 Arduino[3]
+                                          fig.2.1 Arduino[3]
 
  ![21](https://user-images.githubusercontent.com/42475717/45267949-75a25880-b42a-11e8-9bed-731274fbff9e.PNG)
 
@@ -204,7 +204,7 @@ In  materials  it is  used  as  a  hole making  machine  in   various  materials
  ![24](https://user-images.githubusercontent.com/42475717/45267954-776c1c00-b42a-11e8-9e05-338523f5181e.PNG)
 
 
-                                          Fig.5 Drilling Machine[3]
+                                     Fig.5 Drilling Machine[3]
 
 
 
@@ -213,7 +213,7 @@ These   two  are  used  to join  two materials  or machines  together. Bolt  is 
  
  ![25](https://user-images.githubusercontent.com/42475717/45267800-79cd7680-b428-11e8-92fd-d0fef46fe6fb.PNG)
 
-                                           Fig.6 Nuts and Bolts[3]
+                                     Fig.6 Nuts and Bolts[3]
  
 
 
