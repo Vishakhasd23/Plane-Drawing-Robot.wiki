@@ -1,49 +1,32 @@
-##  Problem definition:
+## Task 2.1: For the chosen need statement, write the problem definition
+![1](https://user-images.githubusercontent.com/42475717/45267437-43d8c400-b421-11e8-9398-4803c913bbf0.PNG)
+## Task 2.2: Write Use case diagram to represent the above system
+![2](https://user-images.githubusercontent.com/42475717/45267438-44715a80-b421-11e8-83ba-858fd40c0c3b.PNG)
+## Task 2.3: Functional Structure(Write detailed system sub functions for each Usecase)
+![3](https://user-images.githubusercontent.com/42475717/45267439-4509f100-b421-11e8-90e8-7657ba50d723.PNG)
+## Task 2.4: List the inputs, outputs of the system and represent black box model
+![4](https://user-images.githubusercontent.com/42475717/45267440-4509f100-b421-11e8-863a-b610272be0b1.PNG)
+## Task 2.5: Write the glass box representation of the above system
+![5](https://user-images.githubusercontent.com/42475717/45267441-463b1e00-b421-11e8-84b6-cb493ebf2d39.PNG)
 
-“Design a Robot which draws given shape and patterns on paper for further use in an art and craft supply store .It should be safe, affordable, user friendly. Robot must be useful for factory purpose and it should draw only the outline. Cost of the robot should be less than Rs.4000 and weight of robot should not exceed 3000gm. Robot should work at least for 3 hours and it should draw shape and pattern give by the designer. Robot should sense the presence of paper and marker and should give notification if system goes wrong .Robot should run automatically and should have lighting system to indicate on/off mechanism.”
-## Use case diagram to represent the above system:
+## Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. 
 
+![6](https://user-images.githubusercontent.com/42475717/45267442-46d3b480-b421-11e8-8d9b-7fe8663043ae.PNG)
+## Task 2.7: In the above table draw the selection path showing the concepts .Draw the four conceptual models below.
+###  Concept 1:
+![7](https://user-images.githubusercontent.com/42475717/45267443-476c4b00-b421-11e8-9ce7-11cc6a906db5.PNG)
 
-## Functional Structure:
+                                        Fig.1.1 Plotter drawing robot 
 
-|Usecase 1: Firmware|Subfunctions list-To feed software of working instructions, for device to perform basic output tasks|
-|-------------------|----------------------------------------------------------------------------------------------------|
-|Usecase 2: Arduino|Subfunctions List-To activate a motor, On/Off LED|
-|Usecase 3: Sensors|Subfunctions List-To sense presence of Paper, Pen, Light|
-|Usecase 4: Battery|Subfunctions List-To starts/stop robot,to process commands|
+ ###  Concept 2:
+![8](https://user-images.githubusercontent.com/42475717/45267444-4804e180-b421-11e8-88d2-e45fc518618c.PNG)
 
-## Inputs,Outputs of the system and Black box model:
+                                         Fig1.2 Turtle robot
+ ###  Concept 3:
+![9](https://user-images.githubusercontent.com/42475717/45267445-4804e180-b421-11e8-9c4b-9ae59335005a.PNG)
 
-|Inputs|Outputs|
-|------|-------|
-|1.Instructions in Firmware|1.Device performs basic output functions|
-|2.Pen|2.To draw sketch of given design|
-|3.Switches|3.To on/off robot|
-|4.	|4.
- 
-## Glass box representation of the above system:
+                                         Fig.1.3 Ressam robot
+ ###  Concept 4:
+![10](https://user-images.githubusercontent.com/42475717/45267446-49360e80-b421-11e8-9ba9-3a2a6f24e24a.PNG)
 
-## Morphological chart by exploring the other alternative means of achieving the subfunctions: 
-
-|Function|Mean1|Mean2|Mean3|Mean4|
-|--------|-----|-----|-----|-----|
-|1.Movement|Caster wheels|Rollers|Linkage mechanism|Frictionless|
-|2.Working of robot|Batteries|Remote control|Charging|Electricity|
-|3.Designs|Spiral|3D|Shapes like square, circle,etc|Alphabets|
-|4.|||||				
-	
-## Conceptual Models 		
-Concept 1
-
-Concept 2
-
-Concept 3
-
-Concept 4
-	
-				
-				
-				
-
-
- 
+                                         Fig.1.4 Arm drawing robot
