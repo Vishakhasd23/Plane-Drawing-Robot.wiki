@@ -45,8 +45,8 @@ These robots are used for calligraphy writing , to sign diplomas and certificate
 
 ## 1.Official Signature Machine:
 This machine was designed by “John Isaac Hawkins” in 1803 which is very useful in duplicating signatures. Celebrities and Politicians receive hundreds of letter a day. This leads to a situation that they must artificially produce their signature .It is also useful to put signatures on marks cards,Transfer Certificate etc.[2]
-
-![](https://cdn.evilmadscientist.com/catalog/emskits/axidraw/site/640v3/blogPhotos/1@2x.jpg)
+ 
+![11](https://user-images.githubusercontent.com/42475717/45267791-74702c00-b428-11e8-84a2-f516c602be6f.PNG)
 
                                Fig.1.1 Official signature machine[3]
 
@@ -55,7 +55,7 @@ This machine was designed by “John Isaac Hawkins” in 1803 which is very usef
 ## 2.Artwork Machine:
 
 This machine is useful for making arts on papers, clothes(like t-shirts, bedsheets), walls, etc. It works on the instructions given by the computer which is feeded in it by the user.
-![](https://www.researchgate.net/profile/Sumit_Pandey6/publication/304215840/figure/fig4/AS:375518173122563@1466541917503/Drawing-machines-and-artwork-created-in-workshop-3.png)
+ 
 
                                  Fig.1.2 Artwork Machine[3]
 
